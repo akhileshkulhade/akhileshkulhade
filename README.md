@@ -31,7 +31,7 @@ Here are some ideas to get you started:
 
 ## 🚀 About Me
 
-I am a DevOps Manager with over 17+ years of experience in designing, building, and scaling enterprise-grade platforms across cloud and hybrid environments. Based in 🇮🇳 India, I have led both onsite and distributed teams in delivering secure, resilient, and automation-driven infrastructure solutions.
+I am a DevOps Manager with over 18+ years of experience in designing, building, and scaling enterprise-grade platforms across cloud and hybrid environments. Based in 🇮🇳 India, I have led both onsite and distributed teams in delivering secure, resilient, and automation-driven infrastructure solutions.
 
 My expertise lies in architecting cloud-native platforms, CI/CD, Kubernetes-based workloads, observability frameworks, and Infrastructure as Code (IaC) to enable high-performing engineering organizations.
 
