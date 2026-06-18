@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=4000&color=00BFFF&center=true&vCenter=true&width=500&lines=17%2B+Years+Experience;Solution+Architect;Cloud+%26+DevOps+Expert" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=4000&color=00BFFF&center=true&vCenter=true&width=500&lines=18%2B+Years+Experience;Solution+Architect;Cloud+%26+DevOps+Expert" />
 </p>
 
 
